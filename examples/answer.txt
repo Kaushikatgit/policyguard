@@ -1,0 +1,3 @@
+Members can borrow books for 21 days.
+Members can renew magazines.
+Members can borrow magazines for 21 days.
